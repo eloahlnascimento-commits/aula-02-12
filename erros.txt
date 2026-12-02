@@ -1,0 +1,7 @@
+Foi utilizado ID, mas o correto é id, pois JavaScript diferencia letras maiúsculas e minúsculas.
+Falta async na declaração da função.
+O certo é await fetch(url) para aguardar a resposta da API.
+O if (resposta.oko) deveria ser if (!resposta.ok).
+A resposta. json deveria ser await resposta.json().
+post.titulo deveria ser post.title.
+Falta declarar a variavel no catch: catch (erro).
